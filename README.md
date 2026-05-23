@@ -116,11 +116,12 @@ pip install pandas numpy matplotlib seaborn
 ## How to Run
 
 1. Download the dataset from Kaggle: [Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows)
-2. Open `Untitled1.ipynb` in Google Colab or Jupyter Notebook
+2. Open `Netflix-Content-Analysis.ipynb` in Google Colab or Jupyter Notebook
 3. Run all cells sequentially
 
 ---
 
 ## Author
+Priya Maurya 
 
 Data analysis performed as part of an exploratory data science project on the Netflix content library.
